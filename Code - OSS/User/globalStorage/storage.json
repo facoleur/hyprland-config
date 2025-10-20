@@ -1,0 +1,55 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "9fb37e57aeb47d334164c6c17e9a8167a34284ab2809454630a254ffd9999773",
+    "telemetry.devDeviceId": "98a35072-87ce-4ad2-b4ec-a9ab1a352c46",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1760971814154"
+            }
+        ]
+    },
+    "windowControlHeight": 22,
+    "profileAssociations": {
+        "workspaces": {},
+        "emptyWindows": {
+            "1760971814154": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/facoleur/.config/Code - OSS/Backups/1760971814154",
+            "uiState": {
+                "mode": 3,
+                "display": 35,
+                "width": 1200,
+                "height": 800,
+                "x": 2880,
+                "y": 0
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 2.25,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        }
+    }
+}

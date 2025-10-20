@@ -1,0 +1,21 @@
+2025/10/20-22:08:07.961 5 Reusing MANIFEST /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Session Storage/MANIFEST-000001
+2025/10/20-22:08:07.962 5 Recovering log #10
+2025/10/20-22:08:07.963 5 Reusing old log /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Session Storage/000010.log 
+2025/10/20-22:13:50.063 5 Level-0 table #14: started
+2025/10/20-22:13:50.069 5 Level-0 table #14: 21855 bytes OK
+2025/10/20-22:13:50.077 5 Delete type=0 #10
+2025/10/20-22:56:09.375 7 Level-0 table #16: started
+2025/10/20-22:56:09.399 7 Level-0 table #16: 150427 bytes OK
+2025/10/20-22:56:09.437 7 Delete type=0 #13
+2025/10/20-23:08:49.673 7 Level-0 table #18: started
+2025/10/20-23:08:49.682 7 Level-0 table #18: 137456 bytes OK
+2025/10/20-23:08:49.694 7 Delete type=0 #15
+2025/10/20-23:08:49.695 7 Compacting 4@0 + 1@1 files
+2025/10/20-23:08:49.706 7 Generated table #19@0: 875 keys, 170883 bytes
+2025/10/20-23:08:49.706 7 Compacted 4@0 + 1@1 files => 170883 bytes
+2025/10/20-23:08:49.715 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-23:08:49.717 7 Delete type=2 #8
+2025/10/20-23:08:49.717 7 Delete type=2 #11
+2025/10/20-23:08:49.717 7 Delete type=2 #14
+2025/10/20-23:08:49.717 7 Delete type=2 #16
+2025/10/20-23:08:49.717 7 Delete type=2 #18

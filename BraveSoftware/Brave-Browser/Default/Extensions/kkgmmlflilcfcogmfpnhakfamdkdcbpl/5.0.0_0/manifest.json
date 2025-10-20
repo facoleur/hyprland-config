@@ -1,0 +1,29 @@
+{
+   "background": {
+      "service_worker": "main.js"
+   },
+   "content_scripts": [ {
+      "js": [ "data/defaults.js", "data/AutoScroll.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_end"
+   } ],
+   "description": "This extension adds customizable autoscroll support to Chrome.",
+   "icons": {
+      "128": "data/images/icons/icon128.png",
+      "16": "data/images/icons/icon16.png",
+      "32": "data/images/icons/icon32.png",
+      "48": "data/images/icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArUJPnpzOYO2JUXx6hoB8+Z8yPhYPNcXixtLMz5DsdZzPo12pAVjrAkqqJcs7MXYDrT3/jgjqNS4nbeDSl0nmm2HWvkkwXceudmEc92GcyOesEBcwveckkL1yghPa1gap9IRBB4iqIGSjXssbx/Zgjzs6cefYTKoBPVnKYJ8gR/M8KNKO5HZcc4u042UmRIurtO7g72vwpUhLteF9dH9BcukirsQo9fJHmd/MK4F0Fzab+Bvo8SZLHBS+9BpB6/EafokIqPyTHb/qI2rDTvUwI63pu6gRLm01NFxZCTV/6D9ZYLTG0P2SkmS3EFIsal8yFBi+XY+2iTVZJVwX+jBMDwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "88",
+   "name": "AutoScroll 2.0",
+   "options_page": "data/options.html",
+   "permissions": [ "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "5.0.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "data/images/origin/*.svg" ]
+   } ]
+}

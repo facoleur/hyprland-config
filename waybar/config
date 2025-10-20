@@ -1,0 +1,61 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+
+  "modules-left": [],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "custom/bitcoin",
+    "bluetooth",
+    "network",
+    "pulseaudio",
+    "battery"
+  ],
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "battery": {
+    "format": "{capacity}% ",
+    "format-charging": "{capacity}% ⚡",
+    "format-plugged": "{capacity}% 🔌",
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "interval": 30
+  },
+
+  "network": {
+    "format-wifi": " {essid}",
+    "format-ethernet": " {ifname}",
+    "format-disconnected": "󰤭 Disconnected"
+  },
+
+  "pulseaudio": {
+    "format": "{volume}% ",
+    "format-muted": "",
+    "tooltip": "Audio Volume",
+    "on-click": "hyprctl dispatch exec '[center;size 900 600] pavucontrol'"
+  },
+
+  "bluetooth": {
+    "format": " {status}",
+    "format-disabled": " off",
+    "format-connected": " on",
+    "interval": 10,
+    "tooltip": "Bluetooth Devices",
+    "on-click": "hyprctl dispatch exec '[center;size 900 600] rofi-bluetooth'"
+  },
+
+  "custom/bitcoin": {
+    "format": "₿ {}",
+    "exec": "price=$(curl -s --max-time 5 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd' | jq -r '.bitcoin.usd // empty'); if [ -z \"$price\" ]; then echo 'N/A'; else printf '%.0f' \"$price\"; fi",
+    "interval": 300,
+    "tooltip": "Bitcoin price (USD)"
+  }
+}
+

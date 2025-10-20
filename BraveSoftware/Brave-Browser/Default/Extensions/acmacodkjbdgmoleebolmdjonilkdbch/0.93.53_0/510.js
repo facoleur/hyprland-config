@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrabby=self.webpackChunkrabby||[]).push([[510],{756510:(e,a,b)=>{b.r(a),b.d(a,{default:()=>s});const s="- 支持任意 Token 直接充值永续合约\n- Swap 支持 HyperEVM"}}]);

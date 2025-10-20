@@ -1,0 +1,60 @@
+{
+   "checksum": "edab34b6b39dcff4012d86a5da7b412b",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13405470846068414",
+            "date_last_used": "0",
+            "guid": "e31733dd-5b65-45c3-8cd4-39d90219806c",
+            "id": "5",
+            "name": "",
+            "type": "url",
+            "url": "https://www.notion.so/Home-27ddd4c4f10e80878b59db9b64cfc72b"
+         }, {
+            "date_added": "13405470855476352",
+            "date_last_used": "0",
+            "guid": "5594cb2b-a640-4927-a7ec-db87cdd6b5b7",
+            "id": "6",
+            "name": "",
+            "type": "url",
+            "url": "https://calendar.google.com/calendar/u/0/r/week?pli=1"
+         }, {
+            "date_added": "13405470868548291",
+            "date_last_used": "0",
+            "guid": "ae6009af-d208-45c2-bf69-0a34270e7483",
+            "id": "7",
+            "name": "",
+            "type": "url",
+            "url": "https://github.com/facoleur?tab=repositories"
+         } ],
+         "date_added": "13405469335991035",
+         "date_last_used": "0",
+         "date_modified": "13405470868548291",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13405469335991035",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13405469335991035",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrabby=self.webpackChunkrabby||[]).push([[351],{695351:(a,s,b)=>{b.r(s),b.d(s,{default:()=>e});const e="- Swap 支持 Plasma 链\n- Swap 支持 TAC 链"}}]);

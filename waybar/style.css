@@ -1,0 +1,30 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 16px;
+  color: #e0def4;
+}
+
+window#waybar {
+  background: #00000;
+}
+
+#clock, #battery, #network, #pulseaudio, #bluetooth, #custom-bitcoin {
+  padding: 0 10px;
+}
+
+#custom-bitcoin {
+  color: #f9e2af;
+}
+
+#battery.warning {
+  color: #f9e2af;
+}
+
+#battery.critical {
+  color: #f38ba8;
+}
+
+#pulseaudio.muted {
+  color: #888888;
+}
+

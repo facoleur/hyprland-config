@@ -1,0 +1,12 @@
+2025/10/20-22:08:07.946 10172 Reusing MANIFEST /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/nngceckbapebfimnlniiiahkandclblb/MANIFEST-000001
+2025/10/20-22:08:07.946 10172 Recovering log #11
+2025/10/20-22:08:07.962 10172 Reusing old log /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/nngceckbapebfimnlniiiahkandclblb/000011.log 
+2025/10/20-22:56:17.479 10172 Level-0 table #17: started
+2025/10/20-22:56:17.491 10172 Level-0 table #17: 4574223 bytes OK
+2025/10/20-22:56:17.498 10172 Delete type=0 #11
+2025/10/20-22:59:09.948 10176 Compacting 1@1 + 1@2 files
+2025/10/20-22:59:09.974 10176 Generated table #18@1: 52 keys, 1397483 bytes
+2025/10/20-22:59:09.974 10176 Compacted 1@1 + 1@2 files => 1397483 bytes
+2025/10/20-22:59:10.017 10176 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/20-22:59:10.018 10176 Delete type=2 #14
+2025/10/20-22:59:10.018 10176 Delete type=2 #17

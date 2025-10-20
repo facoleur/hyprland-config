@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "campaigns": [
+    {
+      "campaignId": "090ab4a2-bbcc-4ce3-a41c-a10bc21a36bc",
+      "logo": {
+        "imageUrl": "77871207-d337-4606-b619-60c545508c8e/791a83cf-a248-4774-a982-a00468d1e69f.png",
+        "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_1",
+        "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+        "companyName": "Xapo"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "77871207-d337-4606-b619-60c545508c8e/4f76f24e-2fdd-44b8-ba41-f0601c670a5e.jpg",
+          "creativeInstanceId": "b8374def-a031-4646-8b79-4ded0237d7b7",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        },
+        {
+          "imageUrl": "1469da54-2b33-4777-a12b-1b5ce96bd2ad/f3b69dd2-04b0-48e7-bec2-9a7c3c27221f.jpg",
+          "creativeInstanceId": "7593cd1f-41d6-4da8-bc44-fa3207a6ea52",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          },
+          "logo": {
+            "imageUrl": "1469da54-2b33-4777-a12b-1b5ce96bd2ad/791a83cf-a248-4774-a982-a00468d1e69f.png",
+            "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_3",
+            "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+            "companyName": "Xapo"
+          }
+        },
+        {
+          "imageUrl": "0ad20ce4-cf26-4af3-83b1-eb6a9413e455/eb125104-7a8c-414d-8bd9-f8b718ed6903.jpg",
+          "creativeInstanceId": "b8b96b50-bbec-4043-a4dc-933c6cf02872",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          },
+          "logo": {
+            "imageUrl": "0ad20ce4-cf26-4af3-83b1-eb6a9413e455/791a83cf-a248-4774-a982-a00468d1e69f.png",
+            "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_5",
+            "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+            "companyName": "Xapo"
+          }
+        }
+      ]
+    }
+  ],
+  "campaigns2": [
+    {
+      "campaignId": "090ab4a2-bbcc-4ce3-a41c-a10bc21a36bc",
+      "logo": {
+        "imageUrl": "77871207-d337-4606-b619-60c545508c8e/791a83cf-a248-4774-a982-a00468d1e69f.png",
+        "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_1",
+        "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+        "companyName": "Xapo"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "77871207-d337-4606-b619-60c545508c8e/4f76f24e-2fdd-44b8-ba41-f0601c670a5e.jpg",
+          "creativeInstanceId": "b8374def-a031-4646-8b79-4ded0237d7b7",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        },
+        {
+          "imageUrl": "1469da54-2b33-4777-a12b-1b5ce96bd2ad/f3b69dd2-04b0-48e7-bec2-9a7c3c27221f.jpg",
+          "creativeInstanceId": "7593cd1f-41d6-4da8-bc44-fa3207a6ea52",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          },
+          "logo": {
+            "imageUrl": "1469da54-2b33-4777-a12b-1b5ce96bd2ad/791a83cf-a248-4774-a982-a00468d1e69f.png",
+            "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_3",
+            "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+            "companyName": "Xapo"
+          }
+        },
+        {
+          "imageUrl": "0ad20ce4-cf26-4af3-83b1-eb6a9413e455/eb125104-7a8c-414d-8bd9-f8b718ed6903.jpg",
+          "creativeInstanceId": "b8b96b50-bbec-4043-a4dc-933c6cf02872",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          },
+          "logo": {
+            "imageUrl": "0ad20ce4-cf26-4af3-83b1-eb6a9413e455/791a83cf-a248-4774-a982-a00468d1e69f.png",
+            "destinationUrl": "https://www.xapobank.com/en?utm_source=brave_browser_ad&utm_medium=image&utm_campaign=brave_ntt_sep2025&utm_content=ad_5",
+            "alt": "Xapo Bank - Your bitcoin. Protected. Rewarded. Ready to use. - see how it works.",
+            "companyName": "Xapo"
+          }
+        }
+      ]
+    }
+  ]
+}

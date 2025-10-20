@@ -1,0 +1,4 @@
+2025/10/20-23:50:37.111 171f0 Reusing MANIFEST /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/WebStorage/37/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/20-23:50:37.111 171f0 Recovering log #3
+2025/10/20-23:50:37.112 171f0 Reusing old log /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/WebStorage/37/IndexedDB/indexeddb.leveldb/000003.log 
+2025/10/20-23:50:40.763 171ff Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

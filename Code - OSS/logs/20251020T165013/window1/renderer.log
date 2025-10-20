@@ -1,0 +1,6 @@
+2025-10-20 16:50:14.530 [info] Started local extension host with pid 51409.
+2025-10-20 16:50:14.552 [info] Started initializing default profile extensions in extensions installation folder. file:///home/facoleur/.vscode-oss/extensions
+2025-10-20 16:50:14.674 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-10-20 16:50:14.682 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/facoleur/.vscode-oss/extensions
+2025-10-20 16:50:17.411 [info] [perf] Render performance baseline is 27ms
+2025-10-20 16:50:17.782 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.

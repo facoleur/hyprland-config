@@ -1,0 +1,5 @@
+2025/10/20-22:46:32.355 10183 Creating DB /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb since it was missing.
+2025/10/20-22:46:32.414 10183 Reusing MANIFEST /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/20-23:03:42.738 10172 Level-0 table #5: started
+2025/10/20-23:03:42.769 10172 Level-0 table #5: 1254469 bytes OK
+2025/10/20-23:03:42.808 10172 Delete type=0 #3

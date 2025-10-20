@@ -1,0 +1,13 @@
+[Desktops]
+Id_1=4f2a9156-83fa-4280-8c2e-8b0453f6e0a5
+Id_2=69e5a17d-a3a2-432c-9c8e-c763bef1fe3b
+Rows=2
+
+[Tiling]
+padding=4
+
+[Tiling][38446928-601b-5f48-9682-a0e18da8515c]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][a5a99669-aa5b-5ebc-ab75-55cea31320d0]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}

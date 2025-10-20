@@ -1,0 +1,36 @@
+2025/10/20-23:28:55.999 5 Reusing MANIFEST /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2025/10/20-23:28:56.005 5 Recovering log #111
+2025/10/20-23:28:56.005 5 Reusing old log /home/facoleur/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000111.log 
+2025/10/20-23:36:58.702 7 Level-0 table #115: started
+2025/10/20-23:36:58.710 7 Level-0 table #115: 28808 bytes OK
+2025/10/20-23:36:58.718 7 Delete type=0 #111
+2025/10/20-23:36:58.719 7 Compacting 4@0 + 1@1 files
+2025/10/20-23:36:58.744 7 Generated table #116@0: 502 keys, 1272554 bytes
+2025/10/20-23:36:58.744 7 Compacted 4@0 + 1@1 files => 1272554 bytes
+2025/10/20-23:36:58.752 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-23:36:58.753 7 Delete type=2 #106
+2025/10/20-23:36:58.753 7 Delete type=2 #108
+2025/10/20-23:36:58.753 7 Delete type=2 #110
+2025/10/20-23:36:58.753 7 Delete type=2 #112
+2025/10/20-23:36:58.753 7 Delete type=2 #115
+2025/10/20-23:44:58.702 7 Level-0 table #118: started
+2025/10/20-23:44:58.709 7 Level-0 table #118: 31362 bytes OK
+2025/10/20-23:44:58.718 7 Delete type=0 #114
+2025/10/20-23:50:13.720 7 Level-0 table #120: started
+2025/10/20-23:50:13.728 7 Level-0 table #120: 27166 bytes OK
+2025/10/20-23:50:13.737 7 Delete type=0 #117
+2025/10/20-23:50:36.287 7 Level-0 table #122: started
+2025/10/20-23:50:36.312 7 Level-0 table #122: 27065 bytes OK
+2025/10/20-23:50:36.390 7 Delete type=0 #119
+2025/10/20-23:54:06.148 5 Level-0 table #124: started
+2025/10/20-23:54:06.168 5 Level-0 table #124: 615619 bytes OK
+2025/10/20-23:54:06.179 5 Delete type=0 #121
+2025/10/20-23:54:06.181 5 Compacting 4@0 + 1@1 files
+2025/10/20-23:54:06.211 5 Generated table #125@0: 511 keys, 1274267 bytes
+2025/10/20-23:54:06.211 5 Compacted 4@0 + 1@1 files => 1274267 bytes
+2025/10/20-23:54:06.218 5 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-23:54:06.220 5 Delete type=2 #116
+2025/10/20-23:54:06.221 5 Delete type=2 #118
+2025/10/20-23:54:06.221 5 Delete type=2 #120
+2025/10/20-23:54:06.221 5 Delete type=2 #122
+2025/10/20-23:54:06.221 5 Delete type=2 #124
